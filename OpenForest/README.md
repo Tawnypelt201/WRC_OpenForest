@@ -56,7 +56,8 @@ Development testing used the Windows game through CrossOver on an Apple Silicon 
 Select **Off**, leave the Gameplay settings page, and close the game. Remove the **OpenForest** folder from your UE4SS **Mods** directory.
 
 <img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/de4de658-aa0a-4c0e-8d95-b27084b4a3be" />
+Accidental sneak peak at my next mod that adds Night/Day cycles. Just testing it now.
 
 ## Credits
 
-This mod was designed with help from ChatGPT. I'm a Warriors fan, this is my first time modding a game and I just wanted to experiment. Debug labels use **WCModsDraw** and **WCModsView** from **Clan Mod Studio**, by **HexOffender and contributors**. These optional libraries are installed separately. [Clan Mod Studio on GitHub](https://github.com/HexOffender/warrior-cats-mods).
+AI disclosure: This mod was designed with help from ChatGPT. I'm a Warriors fan, this is my first attempt at a mod and I just wanted to experiment and make this game better. Please help me improve this by trying it out and letting me know how it goes. Debug labels use **WCModsDraw** and **WCModsView** from **Clan Mod Studio**, by **HexOffender and contributors**. These optional libraries are installed separately. [Clan Mod Studio on GitHub](https://github.com/HexOffender/warrior-cats-mods).
