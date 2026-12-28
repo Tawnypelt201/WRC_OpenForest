@@ -42,6 +42,9 @@ Open Forest is a UE4SS Lua mod for **Warrior Cats: Clans of the Forest** that le
 
 The first launch defaults to **Off**. Barrier removal happens in batches, and newly loaded areas are checked periodically.
 
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/998a551a-9f60-43cd-8a1a-f4d1e57a7cca" />
+
+
 ## Compatibility and limitations
 
 Open Forest is intended for standalone gameplay. Ordinary terrain, rocks and other collision can still block movement. Areas beyond the intended boundaries may have incomplete scenery or no walkable floor. In version Open Forest v0.1.0 there are no safegaurds from entering the water. This is a goal for a future version.
@@ -51,6 +54,8 @@ Development testing used the Windows game through CrossOver on an Apple Silicon 
 ## Uninstallation
 
 Select **Off**, leave the Gameplay settings page, and close the game. Remove the **OpenForest** folder from your UE4SS **Mods** directory.
+
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/de4de658-aa0a-4c0e-8d95-b27084b4a3be" />
 
 ## Credits
 
