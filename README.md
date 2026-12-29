@@ -14,9 +14,7 @@ Open Forest is a UE4SS Lua mod for **Warrior Cats: Clans of the Forest** that le
 
 ## Return after a fall
 
-In **On** or **Debug**, Open Forest remembers where your cat first appears in standalone exploration after loading. If your cat descends continuously for at least **2 seconds**, drops at least **15 metres**, and a downward check finds no surface within **30 metres**, the mod asks the game to return your cat to that starting position. A map load clears the old point. Saving again or using fast travel within the same loaded world does not move it.
-
-Press **Control + Shift + Q** to return there manually, including from dry ground. The game checks whether it can place your cat at the destination. Recovery moves your current cat without reloading your save.
+In **On** or **Debug**, Open Forest remembers where your cat was when you last loaded from save. If your cat falls off the edge of the map (including deep water) it should return to that point after two seconds. Using fast travel within the same loaded world does not move it, but hopefully this can be improved in a later version.
 
 ## Requirements
 
