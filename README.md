@@ -18,6 +18,8 @@ In **On** or **Debug**, Open Forest remembers where your cat was when you last l
 
 ## Known issues (upd 31.12.26)
 - No water guard.
+- Some previously inaccessible objects are not solid so you pass right through them.
+- You can access strange areas like the edge of the map or areas where tree roots are not hidden, terrain floats, etc.
 
 ## Requirements
 
